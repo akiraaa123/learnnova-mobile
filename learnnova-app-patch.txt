@@ -1,0 +1,10 @@
+In app.js, replace line 264:
+
+if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) document.documentElement.classList.add('standalone');
+
+with:
+
+if (matchMedia('(display-mode: standalone)').matches || navigator.standalone || /LearnNovaApp/.test(navigator.userAgent)) document.documentElement.classList.add('standalone');
+
+Then bump the ?v=19 cache version in index.html / sw.js and re-upload. This hides the
+"Install app" buttons inside the native Android/iOS app.

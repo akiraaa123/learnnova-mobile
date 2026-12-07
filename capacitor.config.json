@@ -1,0 +1,20 @@
+{
+  "appId": "com.learnnova.app",
+  "appName": "LearnNova",
+  "webDir": "www",
+  "server": {
+    "url": "https://learn-nova.xo.je",
+    "cleartext": false,
+    "allowNavigation": ["learn-nova.xo.je"]
+  },
+  "appendUserAgent": "LearnNovaApp",
+  "backgroundColor": "#00296B",
+  "android": { "allowMixedContent": false },
+  "ios": {
+    "contentInset": "never",
+    "limitsNavigationsToAppBoundDomains": true
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 1500, "backgroundColor": "#00296B", "showSpinner": false }
+  }
+}
